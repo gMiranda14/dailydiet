@@ -12,7 +12,7 @@ Aplicativo de controle de refeições diárias para acompanhamento de dieta.
 ## Como executar o projeto
 
 1. Clone este repositório:
-git clone <seu-link-do-github>
+git clone <https://github.com/gMiranda14/dailydiet>
 
 2. Acesse a pasta do projeto:
 cd daily-diet
